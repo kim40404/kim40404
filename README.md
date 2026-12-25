@@ -4,19 +4,19 @@
 
 I build reliable LLM applications, runtime guardrails and evaluation harnesses for coding agents, end-to-end ML pipelines, and programmatic media workflows. Previously **AI Engineer Intern at FlyRank AI**, where I built a search-ranking pipeline over ~79M Google Search rows in DuckDB (lifting Precision@50 from `0.24` to `0.74`) and automated client analysis workflows with Claude (cutting drafting time by >80%). Outside engineering work, I run [**@fable6_**](https://www.tiktok.com/@fable6_), an Indonesian AI engineering channel (860K+ views) produced through a code-rendered 60fps motion pipeline.
 
-[Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Hugging Face](https://huggingface.co/Kimsang766) · [DEV.to](https://dev.to/kimsang766) · [TikTok (@fable6_)](https://www.tiktok.com/@fable6_) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)
+[Portfolio](https://kimsilalahi.vercel.app) · [AI Agent Suite Live Demo](https://kimsang-agent-suite.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Hugging Face](https://huggingface.co/Kimsang766) · [DEV.to](https://dev.to/kimsang766) · [TikTok (@fable6_)](https://www.tiktok.com/@fable6_) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)
 
 ---
 
-### Open-Source AI Agent Engineering Suite
+### Open-Source AI Agent Engineering Suite · [Interactive Live Workbench](https://kimsang-agent-suite.vercel.app)
 
 | Tool | Problem Solved & Capabilities | Stack |
 | :--- | :--- | :--- |
-| [**agentwall**](https://github.com/kim40404/agentwall) | Runtime firewall for AI coding agents & stdio MCP servers; blocks secret exfiltration, dangerous shell commands, and prompt injection before execution. | TypeScript, Python, Shell, MCP |
-| [**prove-it**](https://github.com/kim40404/prove-it) | Controlled A/B benchmark harness for agent skills, `CLAUDE.md`, and MCP configs on real git history with 95% bootstrap confidence intervals. | TypeScript, Python, Shell, Git |
-| [**api-anything**](https://github.com/kim40404/api-anything) | Turns a 60-second browser session into a live-verified TypeScript SDK, Python SDK, stdio MCP server, and OpenAPI 3.1 spec with zero secrets on disk. | TypeScript, Python, Playwright, MCP |
-| [**qa-anything**](https://github.com/kim40404/qa-anything) | Autonomous adversarial web crawler & form fuzzer that catches XSS, HTTP 500s, and layout bugs, then generates Playwright regression tests, JUnit XML & SARIF. | TypeScript, Python, Playwright |
-| [**remake-anything**](https://github.com/kim40404/remake-anything) | Deconstructs reference videos into frame-exact Remotion TSX projects and closes the agent refinement loop with 6-axis SSIM & CIELAB perceptual scoring. | TypeScript, Python, FFmpeg, Remotion |
+| [**agentwall**](https://github.com/kim40404/agentwall) · [Live Sim](https://kimsang-agent-suite.vercel.app/#agentwall) | Runtime firewall for AI coding agents & stdio MCP servers; blocks secret exfiltration, dangerous shell commands, and prompt injection before execution. | TypeScript, Python, Shell, MCP |
+| [**prove-it**](https://github.com/kim40404/prove-it) · [Live Report](https://kimsang-agent-suite.vercel.app/demos/prove-it-report.html) | Controlled A/B benchmark harness for agent skills, `CLAUDE.md`, and MCP configs on real git history with 95% bootstrap confidence intervals. | TypeScript, Python, Shell, Git |
+| [**api-anything**](https://github.com/kim40404/api-anything) · [Live SDKs](https://kimsang-agent-suite.vercel.app/#api-anything) | Turns a 60-second browser session into a live-verified TypeScript SDK, Python SDK, stdio MCP server, and OpenAPI 3.1 spec with zero secrets on disk. | TypeScript, Python, Playwright, MCP |
+| [**qa-anything**](https://github.com/kim40404/qa-anything) · [Live Audit](https://kimsang-agent-suite.vercel.app/demos/qa-report.html) | Autonomous adversarial web crawler & form fuzzer that catches XSS, HTTP 500s, and layout bugs, then generates Playwright regression tests, JUnit XML & SARIF. | TypeScript, Python, Playwright |
+| [**remake-anything**](https://github.com/kim40404/remake-anything) · [Live Score](https://kimsang-agent-suite.vercel.app/demos/remake-score.html) | Deconstructs reference videos into frame-exact Remotion TSX projects and closes the agent refinement loop with 6-axis SSIM & CIELAB perceptual scoring. | TypeScript, Python, FFmpeg, Remotion |
 
 ---
 
