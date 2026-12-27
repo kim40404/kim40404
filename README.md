@@ -12,11 +12,11 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 
 | Tool | Problem Solved & Capabilities | Stack |
 | :--- | :--- | :--- |
-| [**agentwall**](https://github.com/kim40404/agentwall) · [Live Sim](https://kimsang-agent-suite.vercel.app/#agentwall) | Runtime firewall for AI coding agents & stdio MCP servers; blocks secret exfiltration, dangerous shell commands, and prompt injection before execution. | TypeScript, Python, Shell, MCP |
-| [**prove-it**](https://github.com/kim40404/prove-it) · [Live Report](https://kimsang-agent-suite.vercel.app/demos/prove-it-report.html) | Controlled A/B benchmark harness for agent skills, `CLAUDE.md`, and MCP configs on real git history with 95% bootstrap confidence intervals. | TypeScript, Python, Shell, Git |
-| [**api-anything**](https://github.com/kim40404/api-anything) · [Live SDKs](https://kimsang-agent-suite.vercel.app/#api-anything) | Turns a 60-second browser session into a live-verified TypeScript SDK, Python SDK, stdio MCP server, and OpenAPI 3.1 spec with zero secrets on disk. | TypeScript, Python, Playwright, MCP |
-| [**qa-anything**](https://github.com/kim40404/qa-anything) · [Live Audit](https://kimsang-agent-suite.vercel.app/demos/qa-report.html) | Autonomous adversarial web crawler & form fuzzer that catches XSS, HTTP 500s, and layout bugs, then generates Playwright regression tests, JUnit XML & SARIF. | TypeScript, Python, Playwright |
-| [**remake-anything**](https://github.com/kim40404/remake-anything) · [Live Score](https://kimsang-agent-suite.vercel.app/demos/remake-score.html) | Deconstructs reference videos into frame-exact Remotion TSX projects and closes the agent refinement loop with 6-axis SSIM & CIELAB perceptual scoring. | TypeScript, Python, FFmpeg, Remotion |
+| [**agentwall**](https://github.com/kim40404/agentwall) · [▶ Video](https://kimsang-agent-suite.vercel.app/#agentwall) · [Live Sim](https://kimsang-agent-suite.vercel.app/#agentwall) | Runtime firewall for AI coding agents & stdio MCP servers; blocks secret exfiltration, dangerous shell commands, and prompt injection before execution. | TypeScript, Python, Shell, MCP |
+| [**prove-it**](https://github.com/kim40404/prove-it) · [▶ Video](https://kimsang-agent-suite.vercel.app/#prove-it) · [Live Report](https://kimsang-agent-suite.vercel.app/demos/prove-it-report.html) | Controlled A/B benchmark harness for agent skills, `CLAUDE.md`, and MCP configs on real git history with 95% bootstrap confidence intervals. | TypeScript, Python, Shell, Git |
+| [**api-anything**](https://github.com/kim40404/api-anything) · [▶ Video](https://kimsang-agent-suite.vercel.app/#api-anything) · [Live SDKs](https://kimsang-agent-suite.vercel.app/#api-anything) | Turns a 60-second browser session into a live-verified TypeScript SDK, Python SDK, stdio MCP server, and OpenAPI 3.1 spec with zero secrets on disk. | TypeScript, Python, Playwright, MCP |
+| [**qa-anything**](https://github.com/kim40404/qa-anything) · [▶ Video](https://kimsang-agent-suite.vercel.app/#qa-anything) · [Live Audit](https://kimsang-agent-suite.vercel.app/demos/qa-report.html) | Autonomous adversarial web crawler & form fuzzer that catches XSS, HTTP 500s, and layout bugs, then generates Playwright regression tests, JUnit XML & SARIF. | TypeScript, Python, Playwright |
+| [**remake-anything**](https://github.com/kim40404/remake-anything) · [▶ Video](https://kimsang-agent-suite.vercel.app/#remake-anything) · [Live Score](https://kimsang-agent-suite.vercel.app/demos/remake-score.html) | Deconstructs reference videos into frame-exact Remotion TSX projects and closes the agent refinement loop with 6-axis SSIM & CIELAB perceptual scoring. | TypeScript, Python, FFmpeg, Remotion |
 
 ---
 
@@ -47,3 +47,11 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 - **B.Sc. in Computer Science**, Universitas Sumatera Utara — GPA 3.78 / 4.00 (*Cum Laude*, 2021–2025) · Student Mobility at INTI International University, Malaysia
 - **Anthropic Academy** — 18/18 courses completed (Claude API, Claude Code, MCP, Agent Skills)
 - Based in **Medan, Indonesia** · Open to remote engineering roles worldwide
+
+---
+
+### Work With Me — Remote Roles & Technical Consulting
+
+- **Remote Engineering Roles (Full-Time / Contract):** Applied AI Engineer · AI Agent & MCP Infrastructure · AI Developer Advocate / Creative Technologist
+- **Fixed-Scope Technical Sprints (3–7 Days):** Playwright Web QA & Security Hardening (`qa-anything`) · Internal App-to-MCP & Typed SDK Compilation (`api-anything`) · Claude Code / MCP Security & Benchmarking (`agentwall` + `prove-it`)
+- **Reach Out:** [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Portfolio](https://kimsilalahi.vercel.app) · [Live Video Demos & Workbench](https://kimsang-agent-suite.vercel.app/#work-with-me)
