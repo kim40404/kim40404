@@ -8,7 +8,7 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 
 ---
 
-### Open-Source AI Agent Engineering Suite · [Interactive Live Workbench](https://kimsang-agent-suite.vercel.app)
+### Open-Source AI Agent Engineering Suite · [Interactive Live Workbench](https://kimsang-agent-suite.vercel.app) · [Workbench Repo](https://github.com/kim40404/kimsang-agent-suite)
 
 | Tool | Problem Solved & Capabilities | Stack |
 | :--- | :--- | :--- |
