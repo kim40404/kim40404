@@ -18,7 +18,7 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 | [**qa-anything**](https://github.com/kim40404/qa-anything) · [▶ Video](https://kimsang-agent-suite.vercel.app/#qa-anything) · [Live Audit](https://kimsang-agent-suite.vercel.app/demos/qa-report.html) | Autonomous adversarial web crawler & form fuzzer that catches XSS, HTTP 500s, and layout bugs, then generates Playwright regression tests, JUnit XML & SARIF. | TypeScript, Python, Playwright |
 | [**remake-anything**](https://github.com/kim40404/remake-anything) · [▶ Video](https://kimsang-agent-suite.vercel.app/#remake-anything) · [Live Score](https://kimsang-agent-suite.vercel.app/demos/remake-score.html) | Deconstructs reference videos into frame-exact Remotion TSX projects and closes the agent refinement loop with 6-axis SSIM & CIELAB perceptual scoring. | TypeScript, Python, FFmpeg, Remotion |
 
-> **Reproducible Empirical Study:** [**claude-skills-security-audit**](https://github.com/kim40404/claude-skills-security-audit) — Open benchmark auditing 25 public `SKILL.md` specifications, 30 runtime exfiltration vectors (`8.6 µs` median latency, `0%` false blocks), and 2,400 Monte Carlo A/B evaluation trials.
+> **Reproducible Empirical Study:** [**claude-skills-security-audit**](https://github.com/kim40404/claude-skills-security-audit) · [**Read the Full Breakdown on DEV.to**](https://dev.to/kimsang766/i-audited-25-public-claude-skills-2400-ab-agent-trials-why-static-scanners-vibe-benchmarks-md3) — Open benchmark auditing 25 public `SKILL.md` specifications, 30 runtime exfiltration vectors (`8.6 µs` median latency, `0%` false blocks), and 2,400 Monte Carlo A/B evaluation trials.
 
 ---
 
