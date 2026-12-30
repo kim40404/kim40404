@@ -52,8 +52,9 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 
 ---
 
-### Work With Me — Remote Roles & Technical Consulting
+### Work With Me, Cloud APIs & Pro Packs
 
 - **Remote Engineering Roles (Full-Time / Contract):** Applied AI Engineer · AI Agent & MCP Infrastructure · AI Developer Advocate / Creative Technologist
-- **Fixed-Scope Technical Sprints (3–7 Days):** Playwright Web QA & Security Hardening (`qa-anything`) · Internal App-to-MCP & Typed SDK Compilation (`api-anything`) · Claude Code / MCP Security & Benchmarking (`agentwall` + `prove-it`)
-- **Reach Out:** [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Portfolio](https://kimsilalahi.vercel.app) · [Live Video Demos & Workbench](https://kimsang-agent-suite.vercel.app/#work-with-me)
+- **Instant Cloud & Pro Offerings:** [Enterprise Agent Firewall & CI Pack ($19 ZIP)](https://ko-fi.com/s/82815aa626) · [RapidAPI Managed Cloud Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) · [Apify Cloud Actors](https://apify.com/kimsangsilalahi)
+- **Fixed-Scope Sprints (48–72h PR Delivery):** [Web QA & Playwright Regression Sprint ($99)](https://ko-fi.com/c/78023106f9) · [Custom Website-to-MCP & Typed SDK Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625) · [IDR / DANA Checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout)
+- **Reach Out & Sponsor:** [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Portfolio](https://kimsilalahi.vercel.app) · [Sponsor on Ko-fi](https://ko-fi.com/kimsangsilalahi)
