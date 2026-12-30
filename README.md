@@ -4,7 +4,7 @@
 
 I build reliable LLM applications, runtime guardrails and evaluation harnesses for coding agents, end-to-end ML pipelines, and programmatic media workflows. Previously **AI Engineer Intern at FlyRank AI**, where I built a search-ranking pipeline over ~79M Google Search rows in DuckDB (lifting Precision@50 from `0.24` to `0.74`) and automated client analysis workflows with Claude (cutting drafting time by >80%). Outside engineering work, I run [**@fable6_**](https://www.tiktok.com/@fable6_), an Indonesian AI engineering channel (860K+ views) produced through a code-rendered 60fps motion pipeline.
 
-[Portfolio](https://kimsilalahi.vercel.app) · [AI Agent Suite Live Demo](https://kimsang-agent-suite.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Hugging Face](https://huggingface.co/Kimsang766) · [DEV.to](https://dev.to/kimsang766) · [TikTok (@fable6_)](https://www.tiktok.com/@fable6_) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)
+[Portfolio](https://kimsilalahi.vercel.app) · [AI Agent Suite](https://kimsang-agent-suite.vercel.app) · [YouTube](https://www.youtube.com/@Kimsang_Silalahi) · [Google Scholar](https://scholar.google.com/citations?user=LfX4-5QAAAAJ) · [npm](https://www.npmjs.com/~kimsang766) · [PyPI](https://pypi.org/user/kim766/) · [Hugging Face](https://huggingface.co/Kimsang766) · [Kaggle](https://www.kaggle.com/kimsangsilalahi) · [Contra Services](https://contra.com/kimsang_silalahi_akl5uz44/services) · [Peerlist](https://peerlist.io/kimsilalahi) · [DEV.to](https://dev.to/kimsang766) · [Medium](https://medium.com/@kimsilalahi) · [Credly](https://www.credly.com/users/kimsang-silalahi) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)
 
 ---
 
@@ -26,7 +26,7 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 
 | Project | Focus & Outcome | Stack |
 | :--- | :--- | :--- |
-| [**CiteReady**](https://github.com/kim40404/CiteReady) · [Live](https://cite-ready.vercel.app) · [API](https://github.com/kim40404/citeready-backend) | Generative Engine Optimization (GEO) & AI search visibility auditor combining technical SEO/JSON-LD analysis with resilient LLM scoring and local model fallback. | FastAPI, Next.js, LiteLLM, Ollama |
+| [**CiteReady**](https://github.com/kim40404/CiteReady) · [Live](https://cite-ready.vercel.app) · [Book GEO Audit ($200)](https://contra.com/s/YPvZeYvv-ai-search-and-geo-audit-llmstxt-json-ld-and-citation-score) | Generative Engine Optimization (GEO) & AI search visibility auditor combining technical SEO/JSON-LD analysis with proprietary multi-engine LLM citation scoring. | FastAPI, Next.js, LiteLLM, Ollama |
 | [**flyrank-ml-internship-starter**](https://github.com/kim40404/flyrank-ml-internship-starter) | Runnable search-ranking ML pipeline on anonymized Google Search telemetry, distilled from production ranking work at FlyRank AI. | Python, DuckDB, scikit-learn |
 | [**mlops-churn-dicoding**](https://github.com/kim40404/mlops-churn-dicoding) | Customer retention & revenue-at-risk MLOps pipeline with SHAP explainability, containerized inference API, and live monitoring. | XGBoost, MLflow, FastAPI, Docker, Grafana |
 | [**BILINGUAL-AGENTIC-DATASET**](https://github.com/kim40404/BILINGUAL-AGENTIC-DATASET) · [HF](https://huggingface.co/datasets/Kimsang766/agentic-ai-instructions-id-en) · [Pipeline](https://github.com/kim40404/id-en-data-pipeline) | 1,182 Indonesian–English agentic instruction pairs covering tool use, MCP orchestration, and error recovery (2.1K+ Hugging Face downloads). | Python, Polars, Ollama |
@@ -52,9 +52,14 @@ I build reliable LLM applications, runtime guardrails and evaluation harnesses f
 
 ---
 
-### Work With Me, Cloud APIs & Pro Packs
+### Open-Core Cloud, Turnkey Systems & Fixed-Scope Services
+
+| Tier | Best For | What You Get (Beyond the Free Local CLI) | Access |
+| :--- | :--- | :--- | :--- |
+| **Community CLI (MIT)** | Individual devs testing locally | Single-machine CLI & `stdio` MCP; you manage local Node, Chromium, FFmpeg & infrastructure. | `npx` / GitHub Repos above |
+| **Managed Cloud API & Actors** | Teams, CI pipelines & Zapier/n8n/Make | Zero local Chromium/FFmpeg install, serverless cloud RAM, scheduled cron runs, webhooks & hosted REST SLA. | [RapidAPI ($0–$49/mo)](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) · [Apify Store](https://apify.com/kimsangsilalahi) |
+| **Content OS (White-Label System)** | Creators, startups & agencies | Proprietary private-repo **1 Idea → 10 Platforms** AI content factory + 60fps `-14 LUFS` kinetic motion studio + Telegram 1-tap approval + Playbook PDF & Prompt Pack. | [Get Full Bundle (Rp 500K)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps) |
+| **Done-For-You Engineering (Contra)** | Startups & engineering leaders | **[Custom MCP + AgentWall Guardrails ($750)](https://contra.com/s/UOQPPc6r-custom-mcp-server-and-sub-millisecond-agent-security-guardrail)** · **[60fps Code-Rendered Launch Film ($450)](https://contra.com/s/r7bOWqFl-60fps-code-rendered-saa-s-and-ai-product-launch-video)** · **[AI Search & GEO Audit ($200)](https://contra.com/s/YPvZeYvv-ai-search-and-geo-audit-llmstxt-json-ld-and-citation-score)** | [Hire on Contra (0% Fee)](https://contra.com/kimsang_silalahi_akl5uz44/services) |
 
 - **Remote Engineering Roles (Full-Time / Contract):** Applied AI Engineer · AI Agent & MCP Infrastructure · AI Developer Advocate / Creative Technologist
-- **Instant Cloud & Pro Offerings:** [Enterprise Agent Firewall & CI Pack ($19 ZIP)](https://ko-fi.com/s/82815aa626) · [RapidAPI Managed Cloud Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) · [Apify Cloud Actors](https://apify.com/kimsangsilalahi)
-- **Fixed-Scope Sprints (48–72h PR Delivery):** [Web QA & Playwright Regression Sprint ($99)](https://ko-fi.com/c/78023106f9) · [Custom Website-to-MCP & Typed SDK Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625) · [IDR / DANA Checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout)
-- **Reach Out & Sponsor:** [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [Portfolio](https://kimsilalahi.vercel.app) · [Sponsor on Ko-fi](https://ko-fi.com/kimsangsilalahi)
+- **Direct Contact & Sponsorship:** [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com) · [Portfolio](https://kimsilalahi.vercel.app) · [Ko-fi Pro Packs & Sprints](https://ko-fi.com/kimsangsilalahi)
